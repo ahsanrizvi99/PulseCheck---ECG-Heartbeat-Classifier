@@ -102,7 +102,7 @@ def predict_image(request):
 ### 2. Installation
 
 ```bash
-git clone https://github.com/ahsanrizvi99/automated-ecg-diagnosis.git
+git clone https://github.com/ahsanrizviii/automated-ecg-diagnosis.git
 cd automated-ecg-diagnosis
 pip install -r requirements.txt
 ```
